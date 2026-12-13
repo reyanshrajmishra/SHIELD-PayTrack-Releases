@@ -1,0 +1,27 @@
+SHIELD PayTrack — Proprietary Software Notice
+Copyright (c) SHIELD Intelligence. All rights reserved.
+
+This repository contains official compiled Android application distributions
+(APK files) for SHIELD PayTrack. It does not contain the application's source
+code, which is maintained separately and is not open source.
+
+NOTHING IN THIS REPOSITORY GRANTS AN OPEN-SOURCE LICENCE. No licence is
+granted under the MIT Licence, the Apache Licence, the GNU General Public
+Licence, or any other open-source licence.
+
+You may download an official release APK from this repository and install it
+on a device for your own use, subject to the SHIELD PayTrack Terms of Use
+(paytrack.shieldintelligence.in/terms) and the terms stated in the app.
+
+Except as expressly permitted by law, you may not:
+- redistribute, republish, resell, sublicense or commercially exploit the
+  application or any official build;
+- modify, adapt, decompile, reverse engineer or repackage the application
+  or any official build;
+- use the SHIELD PayTrack name, logo or other branding to distribute
+  modified or unofficial builds.
+
+Every official production build is signed with the publisher's release
+signing certificate. Builds signed with any other certificate — including
+Android debug builds — are not official releases. Verify the SHA-256
+checksum published with each release before installing.
