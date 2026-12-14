@@ -7,10 +7,12 @@ distributions only — not open-source source code.
 
 ## Current status
 
-No production release has been published yet. When the first production
-release is published it will appear below and on the
+Latest release: **v1.0.0** (versionName 1.0.0, versionCode 2) — see
+[`RELEASE-v1.0.0.md`](RELEASE-v1.0.0.md) for details, and the
 [GitHub Releases](https://github.com/reyanshrajmishra/SHIELD-PayTrack-Releases/releases)
-page with its version, release notes and SHA-256 checksum.
+page for the signed APK asset and its SHA-256 checksum. The same APK is also
+available from the official website download page:
+https://paytrack.shieldintelligence.in/download
 
 ## Download
 
