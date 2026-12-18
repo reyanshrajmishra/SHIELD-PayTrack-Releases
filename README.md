@@ -7,7 +7,7 @@ distributions only — not open-source source code.
 
 ## Current status
 
-Latest release: **v1.0.0** (versionName 1.0.0, versionCode 2) — see
+Latest release: **v1.0.0** (versionName 1.0.0, versionCode 3) — see
 [`RELEASE-v1.0.0.md`](RELEASE-v1.0.0.md) for details, and the
 [GitHub Releases](https://github.com/reyanshrajmishra/SHIELD-PayTrack-Releases/releases)
 page for the signed APK asset and its SHA-256 checksum. The same APK is also
