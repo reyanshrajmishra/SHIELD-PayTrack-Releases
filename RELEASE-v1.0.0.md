@@ -13,11 +13,11 @@ device; backups are encrypted before they leave it.
 |---|---|
 | Package ID | `in.shieldintelligence.paytrack` |
 | Version name | `1.0.0` |
-| Version code | `2` |
+| Version code | `3` |
 | Minimum Android version | Android 5.1 (API level 22) or later |
-| File size | 5,893,043 bytes (5.6 MB) |
-| SHA-256 | `7aa6f04fc620b57b7207726389ce0eb38a72828889c754e2eabe7ff3a033bedd` |
-| Released | December 14, 2026 |
+| File size | 5,927,218 bytes (5.7 MB) |
+| SHA-256 | `8f8d37f50921169c8f874b13e350fe7084e8cfb320670f15e1004fe80fc6c0f3` |
+| Released | December 19, 2026 |
 | Signing certificate | `CN=SHIELD PayTrack, OU=Release Engineering, O=SHIELD Intelligence, C=IN` (SHA-256 `d1f9e214894438cc7d87055ccb6a846dd96a1a1e184e61890e112a5d41e4eb06`) |
 
 The same signed APK is also available from the official website download page
