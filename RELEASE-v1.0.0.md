@@ -15,8 +15,8 @@ device; backups are encrypted before they leave it.
 | Version name | `1.0.0` |
 | Version code | `3` |
 | Minimum Android version | Android 5.1 (API level 22) or later |
-| File size | 5,927,218 bytes (5.7 MB) |
-| SHA-256 | `8f8d37f50921169c8f874b13e350fe7084e8cfb320670f15e1004fe80fc6c0f3` |
+| File size | 5,750,855 bytes (5.5 MB) |
+| SHA-256 | `d90fa6839891ed2b1f4927df5d4346fd1bb7931f9cd209487c81cd1d1395de35` |
 | Released | December 19, 2026 |
 | Signing certificate | `CN=SHIELD PayTrack, OU=Release Engineering, O=SHIELD Intelligence, C=IN` (SHA-256 `d1f9e214894438cc7d87055ccb6a846dd96a1a1e184e61890e112a5d41e4eb06`) |
 
